@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="56" fill="#1b1410" stroke="#f59e0b" stroke-width="4"/>
+  <circle cx="60" cy="60" r="46" fill="#f59e0b"/>
+  <circle cx="60" cy="60" r="39" fill="#d97706"/>
+  <circle cx="60" cy="60" r="34" fill="#fde68a"/>
+  <circle cx="45" cy="46" r="5" fill="#dc2626"/>
+  <circle cx="72" cy="44" r="5" fill="#dc2626"/>
+  <circle cx="75" cy="68" r="5" fill="#dc2626"/>
+  <circle cx="48" cy="72" r="5" fill="#dc2626"/>
+  <circle cx="60" cy="58" r="4" fill="#16a34a"/>
+  <line x1="60" y1="26" x2="60" y2="94" stroke="#b45309" stroke-width="1.5"/>
+  <line x1="26" y1="60" x2="94" y2="60" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="14" y="47" width="92" height="26" rx="13" fill="#111827" stroke="#f59e0b" stroke-width="2"/>
+  <text x="60" y="65" text-anchor="middle" fill="#fbbf24" font-family="Georgia, serif" font-size="16" font-weight="bold">Pizzeria</text>
+</svg>

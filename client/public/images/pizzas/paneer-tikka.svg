@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <circle cx="90" cy="90" r="82" fill="#d97706"/>
+  <circle cx="90" cy="90" r="71" fill="#dc2626"/>
+  <circle cx="90" cy="90" r="64" fill="#fde68a"/>
+  <circle cx="62" cy="58" r="10" fill="#fef3c7"/>
+  <circle cx="115" cy="56" r="10" fill="#fef3c7"/>
+  <circle cx="124" cy="102" r="10" fill="#fef3c7"/>
+  <circle cx="64" cy="116" r="10" fill="#fef3c7"/>
+  <circle cx="90" cy="86" r="11" fill="#fef3c7"/>
+  <circle cx="88" cy="54" r="6" fill="#16a34a"/>
+  <circle cx="52" cy="88" r="6" fill="#16a34a"/>
+  <circle cx="112" cy="126" r="6" fill="#16a34a"/>
+  <circle cx="92" cy="118" r="6" fill="#b91c1c"/>
+  <circle cx="128" cy="78" r="6" fill="#b91c1c"/>
+  <circle cx="74" cy="78" r="5" fill="#b91c1c"/>
+  <line x1="90" y1="16" x2="90" y2="164" stroke="#b45309" stroke-width="1.5" opacity="0.5"/>
+  <line x1="16" y1="90" x2="164" y2="90" stroke="#b45309" stroke-width="1.5" opacity="0.5"/>
+</svg>

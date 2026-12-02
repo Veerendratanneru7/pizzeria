@@ -1,0 +1,16 @@
+{
+  "name": "pizzeria",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "start": "npm --prefix server run start",
+    "build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "lint": "npm --prefix server run lint && npm --prefix client run lint",
+    "test": "npm --prefix server run test && npm --prefix client run test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
